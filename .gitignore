@@ -1,0 +1,64 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+
+# Environment files and API keys
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local test and error files
+wispr-test.txt
+startup-error.txt
+
+
+# Backend private and generated files
+server/.env
+server/.env.*
+server/node_modules/
+server/startup-error.txt
+
+# Extra local copy
+vite.config copy.ts
+
+
+
+# Local backup and duplicate files
+src/App bacup.css
+src/App-backup*.tsx
+src/vite.config copy 2.ts
+src/vite.config.ts
